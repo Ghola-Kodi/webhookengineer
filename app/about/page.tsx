@@ -6,7 +6,7 @@ import { NewsletterSection } from "@/components/newsletter-section"
 export const metadata: Metadata = {
   title: "About | RevEng",
   description:
-    "Revenue engineer gg specializing in Stripe optimization, dunning management, and bridging the gap between marketing, sales, and payment data.",
+    "Revenue engineer specializing in Stripe optimization, dunning management, and bridging the gap between marketing, sales, and payment data.",
 }
 
 const expertise = [
@@ -44,7 +44,7 @@ export default function AboutPage() {
             </p>
             <h1 className="mt-4 text-3xl font-bold tracking-tight text-[#0a2540] lg:text-4xl">
               <span className="text-balance">
-                I help businesses stop losing revenue to the gaps between their systems.
+                I help businesses stop23 losing revenue to the gaps between their systems.
               </span>
             </h1>
 

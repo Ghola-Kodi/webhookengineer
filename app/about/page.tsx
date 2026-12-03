@@ -6,7 +6,7 @@ import { NewsletterSection } from "@/components/newsletter-section"
 export const metadata: Metadata = {
   title: "About | RevEng",
   description:
-    "Revenue engineer specializing in Stripe optimization, dunning management, and bridging the gap between marketing, sales, and payment data.",
+    "Revenue engineer gg specializing in Stripe optimization, dunning management, and bridging the gap between marketing, sales, and payment data.",
 }
 
 const expertise = [
